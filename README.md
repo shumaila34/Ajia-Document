@@ -1,6 +1,21 @@
+---
+title: Ajaia Docs
+emoji: 📝
+colorFrom: blue
+colorTo: purple
+sdk: docker
+app_port: 7860
+---
+
 # Ajaia Docs
 
 A lightweight collaborative document editor: create and rename documents, write and format Markdown with a live preview, import/export Markdown and text, and share documents with viewer, commenter, or editor access.
+
+## Deploy on Hugging Face Spaces
+
+Create a **public Space** using the **Docker** SDK and **CPU Basic** hardware. This repository includes the Dockerfile and Space metadata; push the project files to the Space's Git repository to trigger its build. The app serves its UI and API together on port `7860`.
+
+The demo stores documents in a JSON file inside the container. That file is not durable storage and can be reset when the Space rebuilds or restarts.
 
 ## Run locally
 
